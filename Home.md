@@ -2,7 +2,7 @@
 
 Boomerang Home is part of a series of plugins designed to let you pick the functionality you want from the Boomerang suite of plugins.
 
-== Features ==
+# Features
 
 Only the good parts.
 
@@ -12,7 +12,7 @@ Only the good parts.
 * Configurable teleporting message.
 * Homes are saved in individual player files.
 
-== Related Plugins ==
+# Related Plugins
 
 [[http://dev.bukkit.org/bukkit-plugins/bspawn/|{{http://dev.bukkit.org/media/images/84/265/Button.png|Boomerang Spawn}}]][[http://dev.bukkit.org/bukkit-plugins/bextra/|{{http://dev.bukkit.org/media/images/84/264/Button.png|Boomerang Extra}}]]
 [[http://dev.bukkit.org/bukkit-plugins/boomerang-transfer/|{{http://dev.bukkit.org/media/images/84/420/Button.png|Boomerang Transfer}}]]
