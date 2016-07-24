@@ -56,7 +56,7 @@ Example: teleport_message: 0.5</dd>
 
 <dl>
 <dt>sethome</dt>
-<dd>Set player's as named. The name may consist of A-Z and 0-9. If name is omitted and the player has no home set, a home named 'home' will be set for the current location.<br /><br />
+<dd>Set player's home as optionally named to current location. The name may consist of A-Z and 0-9. If name is omitted and the player has no home set, a home named 'home' will be set for the current location.<br /><br />
 Usage: sethome [name]<br />
 Permission: bhome.home
 </dd>
@@ -66,7 +66,7 @@ Usage: delhome [name]<br />
 Permission: bhome.home
 </dd>
 <dt>home</dt>
-<dd>Teleport to named home. If name is omitted and the player has one home set, the player will be teleported to that home's location, otherwise, displays existing homes.<br /><br />
+<dd>Teleport to optionally named home. If name is omitted and the player has one home set, the player will be teleported to that home's location, otherwise, displays existing homes.<br /><br />
 Usage: home [home]<br />
 Permission: bhome.home
 </dd>
