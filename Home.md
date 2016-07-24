@@ -47,6 +47,11 @@ Mac users may find it troubling to use double quotes as TextEdit tends to automa
 Example: teleport_message: '&eWoosh...'</dd>
 </dl>
 
+<dt>spawn_height</dt>
+<dd>The height above the block to spawn a player. Default is 0.5.<br /><br />
+Example: teleport_message: 0.5</dd>
+</dl>
+
 # Commands
 
 <dl>
