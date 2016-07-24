@@ -16,6 +16,7 @@ Only the good parts.
 
 * [[http://dev.bukkit.org/bukkit-plugins/bspawn/|{{http://dev.bukkit.org/media/images/84/265/Button.png|Boomerang Spawn}}]]
 * [[http://dev.bukkit.org/bukkit-plugins/bextra/|{{http://dev.bukkit.org/media/images/84/264/Button.png|Boomerang Extra}}]]
+
 *[[http://dev.bukkit.org/bukkit-plugins/boomerang-transfer/| http://dev.bukkit.org/media/images/84/420/Button.png|Boomerang Transfer}}]]
 
 # Installation and Configuration
