@@ -72,16 +72,16 @@ Permission: bhome.home
 </dd>
 <dt>bhome</dt>
 <dd>Boomerang Home administrative command.<br /><br />
-Usage: bhome [ver[sion] | reload | max [number]]<br />
+Usage: bhome [ver[sion] | reload | max [number] | show &lt;player> [home] | tp &lt;player> [home]]<br />
 Permission: bhome.admin<br /><br />
 Examples:<br />
 /bhome ver - Displays Boomerang Home's version.<br />
 /bhome reload - Reloads config.yml.<br />
 /bhome max 10 - Sets default maximum homes to 10<br />
 /bhome max - Displays current default maximum number of homes.<br />
-/bhome show <player> - Displays a list of homes a player has.<br />
-/bhome show <player> <home> - Displays the coordinates of a home a player has.<br />
-/bhome tp <player> <home> - Teleports caller to a player's home.
+/bhome show &lt;player> - Displays a list of homes a player has.<br />
+/bhome show &lt;player> &lt;home> - Displays the coordinates of a home a player has.<br />
+/bhome tp &lt;player> &lt;home> - Teleports caller to a player's home.
 </dd>
 # Permissions
 
