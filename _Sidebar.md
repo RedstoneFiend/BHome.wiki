@@ -1,0 +1,7 @@
+* [Features](https://github.com/RedstoneFiend/BHome/wiki#features)
+* [Related Plugins](https://github.com/RedstoneFiend/BHome/wiki#related-plugins)
+* [Installation and Configuration](https://github.com/RedstoneFiend/BHome/wiki#installation-and-configuration)
+* [Macros](https://github.com/RedstoneFiend/BHome/wiki#macros)
+* [config.yml](https://github.com/RedstoneFiend/BHome/wiki#configyml)
+* [Commands](https://github.com/RedstoneFiend/BHome/wiki#commands)
+* [Permissions](https://github.com/RedstoneFiend/BHome/wiki#permissions)
