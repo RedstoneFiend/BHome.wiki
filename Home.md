@@ -80,7 +80,7 @@ Examples:<br />
 /bhome max 10 - Sets default maximum homes to 10<br />
 /bhome max - Displays current default maximum number of homes.<br />
 /bhome show &lt;player> - Displays a list of homes a player has.<br />
-/bhome show &lt;player> &lt;home> - Displays the coordinates of a home a player has.<br />
+/bhome show &lt;player> &lt;home> - Displays the coordinates of a player's home.<br />
 /bhome tp &lt;player> &lt;home> - Teleports caller to a player's home.
 </dd>
 # Permissions
