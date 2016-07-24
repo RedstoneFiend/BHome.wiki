@@ -2,6 +2,8 @@
 
 Boomerang Home is part of a series of plugins designed to let you pick the functionality you want from the Boomerang suite of plugins.
 
+BHome Bukkit Dev Site: http://dev.bukkit.org/bukkit-plugins/bhome/
+
 # Features
 
 Only the good parts.
@@ -14,9 +16,9 @@ Only the good parts.
 
 # Related Plugins
 
-* [[http://dev.bukkit.org/bukkit-plugins/bspawn/|{{http://dev.bukkit.org/media/images/84/265/Button.png|Boomerang Spawn}}]]
-* [[http://dev.bukkit.org/bukkit-plugins/bextra/|{{http://dev.bukkit.org/media/images/84/264/Button.png|Boomerang Extra}}]]
-* [[http://dev.bukkit.org/bukkit-plugins/boomerang-transfer/| http://dev.bukkit.org/media/images/84/420/Button.png|Boomerang Transfer}}]]
+* [Boomerang Spawn](http://dev.bukkit.org/bukkit-plugins/bspawn/)
+* [Boomerang Extra](http://dev.bukkit.org/bukkit-plugins/bextra/)
+* [Boomerang Transfer](http://dev.bukkit.org/bukkit-plugins/boomerang-transfer/)
 
 # Installation and Configuration
 
