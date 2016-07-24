@@ -73,7 +73,10 @@ Examples:<br />
 /bhome ver - Displays Boomerang Home's version.<br />
 /bhome reload - Reloads config.yml.<br />
 /bhome max 10 - Sets default maximum homes to 10<br />
-/bhome max - Displays current default maximum number of homes.
+/bhome max - Displays current default maximum number of homes.<br />
+/bhome show <player> - Displays a list of homes a player has.<br />
+/bhome show <player> <home> - Displays the coordinates of a home a player has.<br />
+/bhome tp <player> <home> - Teleports caller to a player's home.
 </dd>
 # Permissions
 
