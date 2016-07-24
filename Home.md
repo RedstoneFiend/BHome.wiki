@@ -17,59 +17,62 @@ Only the good parts.
 [[http://dev.bukkit.org/bukkit-plugins/bspawn/|{{http://dev.bukkit.org/media/images/84/265/Button.png|Boomerang Spawn}}]][[http://dev.bukkit.org/bukkit-plugins/bextra/|{{http://dev.bukkit.org/media/images/84/264/Button.png|Boomerang Extra}}]]
 [[http://dev.bukkit.org/bukkit-plugins/boomerang-transfer/|{{http://dev.bukkit.org/media/images/84/420/Button.png|Boomerang Transfer}}]]
 
-== Installation and Configuration ==
+# Installation and Configuration
 
 Place BHome.jar in your plugins folder and then reload or restart the server. It is recommended that you test and configure any plugin on a test server. BHome is preconfigured to allow each player 5 homes.
 
-=== Macros ===
+# Macros
 
 The player teleport message may be customized in config.yml.
 
 **&x** - color code where x is the color code.
 
-{{http://dev.bukkit.org/media/images/84/160/mc-colors.gif|Minecraft Color Codes}}
+![Minecraft Color Code Chart](http://chrisbot.net/img/plugins/bhome/mc-colors.gif)
 
-=== config.yml ===
+# config.yml
 
 Strings can be a challenging thing to enter into a config.yml. It is recommended you use single quotes ( ' ) around strings with other than alpha-numeric content such as formatted messages. 
 
 Mac users may find it troubling to use double quotes as TextEdit tends to automatically alter closing quotes which won't play with YAML. To get around that, copy and paste quotes.
 
-; max_homes
-: The default maximum number of homes a player may set. If using a permissions plugin that supports groups and per-player permissions, you may set the number of homes per group using permission **bhome.max.x** where x is the maximum number of homes for the group or player.
+<dl>
+<dt>max_homes</dt>
+<dd>The default maximum number of homes a player may set. If using a permissions plugin that supports groups and per-player permissions, you may set the number of homes per group using permission **bhome.max.x** where x is the maximum number of homes for the group or player.<dd>
 
-; teleport_message
-: This message is displayed to the teleporting player when the home command is used. If this entry is empty, no message will be displayed to the player.\\\\
-Example: ##teleport_message: '&eWoosh...'##
+<dt>teleport_message</dt>
+<dd>This message is displayed to the teleporting player when the home command is used. If this entry is empty, no message will be displayed to the player.<br /><br />
+Example: teleport_message: '&eWoosh...'</dd>
+</dl>
 
-== Commands ==
+# Commands
 
-; sethome
-: Set player's named home. The name may consist of A-Z and 0-9. If name is omitted, displays existing homes.\\\\
-Usage: ##sethome [name]##\\
+<dl>
+<dt>sethome</dt>
+<dd>Set player's named home. The name may consist of A-Z and 0-9. If name is omitted, displays existing homes.<br /><br />
+Usage: ##sethome [name]##<br />
 Permission: bhome.home
-
-; delhome
-: Delete player's named home. If name is omitted, displays existing homes.\\\\
+</dd>
+<dt>delhome</dt>
+<dd>Delete player's named home. If name is omitted, displays existing homes.<br /><br />
 Usage: ##delhome [name]##\\
 Permission: bhome.home
-
-; home
-: Teleport to named home. If name is omitted, displays existing homes.\\\\
-Usage: ##home [home]##\\
+</dd>
+<dt>home</dt>
+<dd>Teleport to named home. If name is omitted, displays existing homes.<br /><br />
+Usage: ##home [home]##<br />
 Permission: bhome.home
-
-; bhome
-: Boomerang Home administrative command.\\\\
-Usage: ##bhome [ver[sion] | reload | max [number]]##\\
-Permission: bhome.admin\\\\
+</dd>
+<dt>bhome</dt>
+<dd>Boomerang Home administrative command.<br /><br />
+Usage: ##bhome [ver[sion] | reload | max [number]]##<br />
+Permission: bhome.admin<br /><br />
 Examples:\\
-/bhome ver - Displays Boomerang Home's version.\\
-/bhome reload - Reloads config.yml.\\
-/bhome max 10 - Sets default maximum homes to 10\\
+/bhome ver - Displays Boomerang Home's version.<br />
+/bhome reload - Reloads config.yml.<br />
+/bhome max 10 - Sets default maximum homes to 10<br />
 /bhome max - Displays current default maximum number of homes.
-
-== Permissions ==
+</dd>
+# Permissions
 
 bhome.admin - allow admin commands
 
