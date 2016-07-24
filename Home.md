@@ -49,24 +49,24 @@ Example: teleport_message: '&eWoosh...'</dd>
 <dl>
 <dt>sethome</dt>
 <dd>Set player's named home. The name may consist of A-Z and 0-9. If name is omitted, displays existing homes.<br /><br />
-Usage: ##sethome [name]##<br />
+Usage: sethome [name]<br />
 Permission: bhome.home
 </dd>
 <dt>delhome</dt>
 <dd>Delete player's named home. If name is omitted, displays existing homes.<br /><br />
-Usage: ##delhome [name]##\\
+Usage: delhome [name]<br />
 Permission: bhome.home
 </dd>
 <dt>home</dt>
 <dd>Teleport to named home. If name is omitted, displays existing homes.<br /><br />
-Usage: ##home [home]##<br />
+Usage: home [home]<br />
 Permission: bhome.home
 </dd>
 <dt>bhome</dt>
 <dd>Boomerang Home administrative command.<br /><br />
-Usage: ##bhome [ver[sion] | reload | max [number]]##<br />
+Usage: bhome [ver[sion] | reload | max [number]]<br />
 Permission: bhome.admin<br /><br />
-Examples:\\
+Examples:<br />
 /bhome ver - Displays Boomerang Home's version.<br />
 /bhome reload - Reloads config.yml.<br />
 /bhome max 10 - Sets default maximum homes to 10<br />
