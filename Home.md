@@ -83,6 +83,8 @@ Examples:<br />
 /bhome show &lt;player> &lt;home> - Displays the coordinates of a player's home.<br />
 /bhome tp &lt;player> &lt;home> - Teleports caller to a player's home.
 </dd>
+</dl>
+
 # Permissions
 
 bhome.admin - allow admin commands
